@@ -1,0 +1,16 @@
+_site/
+__pycache__/
+*.pyc
+.DS_Store
+.env*
+*.pem
+*.key
+*.zip
+*.tar*
+private-*/
+drafts/
+node_modules/
+.openai/
+.vscode/
+.idea/
+*.tmp
